@@ -1,2 +1,2 @@
 Welcome to the club-activities wiki!
-日本語に変換をやめる。
+Please read without translating into Japanese.
