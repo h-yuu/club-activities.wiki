@@ -1,2 +1,2 @@
 Welcome to the club-activities wiki!
-日本語翻訳機能を停止してください。
+日本語に変換している場合、その機能を停止してください。
